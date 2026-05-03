@@ -4,11 +4,11 @@ Selamat datang di dokumentasi teknis **Ilyra Marketplace** — bagian dari ekosi
 
 ## Halaman
 
-- [[01-Overview|1. Overview Project]]
-- [[02-Tech-Stack|2. Tech Stack]]
-- [[03-Environment|3. Environment & Prasyarat]]
-- [[04-Struktur-Folder|4. Struktur Folder]]
-- [[05-Setup-Guide|5. Setup Guide]]
+- [[01-Overview]]
+- [[02-Tech-Stack]]
+- [[03-Environment]]
+- [[04-Struktur-Folder]]
+- [[05-Setup-Guide]]
 
 ## Status Project
 
