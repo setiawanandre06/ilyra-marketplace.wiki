@@ -15,9 +15,9 @@ Selamat datang di dokumentasi teknis **Ilyra Marketplace** — bagian dari ekosi
 | Item                            | Status        |
 | ------------------------------- | ------------- |
 | Project setup & struktur folder | ✅ Selesai    |
-| Django startapp                 | ⏳ Berikutnya |
-| Price monitoring (Shopee)       | ⏳ Mendatang  |
-| Excel export                    | ⏳ Mendatang  |
+| Django startapp                 | ✅ Selesai    |
+| Price monitoring (Shopee)       | ✅ Selesai    |
+| Excel export                    | ⏳ Berikutnya |
 | Shopee Open API sync            | ⏳ Mendatang  |
 | Tokopedia integration           | ⏳ Mendatang  |
 | TikTok Shop integration         | ⏳ Mendatang  |
